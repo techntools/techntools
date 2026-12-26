@@ -10,6 +10,8 @@ I am a Vim/tmux user living inside a terminal.
 
 Talk is cheap. Click to see my code contributions.
 
+- <a href="https://github.com/jaredwray/qified/pull/286">@qified/rabbitmq</a>&nbsp;Added cluster support for message and task providers
+
 - <a href="https://github.com/jaredwray/qified/pulls?q=is%3Apr+is%3Aclosed+author%3Atechntools">@qified/nats and @qified/zeromq</a>&nbsp;Added NATS and ZeroMQ as message providers
 
 - <a href="https://github.com/wesleytodd/express-openapi/pulls?q=is%3Apr+author%3Atechntools+is%3Aclosed">express-openapi</a>&nbsp;Added support for custom validations with <a href="https://github.com/ajv-validator/ajv-keywords">ajv-keywords</a>
